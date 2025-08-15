@@ -1,0 +1,11 @@
+UI_RU = {
+    UI_prof_mechanicElectric = "Механик-электрик",
+
+    UI_prof_mechanicUniversal = "Механик всех сов.автопромов",
+
+    UI_prof_MetalWorker1 = "Сварщик I разряда",
+
+    UI_prof_MetalWorker3 = "Сварщик III разряда",
+
+    UI_prof_MetalWorker7 = "Сварщик VII разряда"
+}

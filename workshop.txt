@@ -1,0 +1,6 @@
+version=1
+id=3549368116
+title=Hardwork Rework
+description=Added new occupations
+tags=Build 42;Misc;Skills
+visibility=public

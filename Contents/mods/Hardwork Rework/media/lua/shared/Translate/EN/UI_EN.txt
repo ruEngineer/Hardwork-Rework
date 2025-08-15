@@ -1,0 +1,11 @@
+UI_EN = {
+    UI_prof_mechanicElectric = "Electrical mechanic",
+
+    UI_prof_mechanicUniversal = "Handy mechanic",
+
+    UI_prof_MetalWorker1 = "Welder I category",
+
+    UI_prof_MetalWorker3 = "Welder III category",
+
+    UI_prof_MetalWorker7 = "Welder VII category"
+}
